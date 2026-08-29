@@ -1,0 +1,7 @@
+.venv/
+__pycache__/
+*.pyc
+data/vector_store/*
+!data/vector_store/.gitkeep
+data/runtime/*
+!data/runtime/.gitkeep

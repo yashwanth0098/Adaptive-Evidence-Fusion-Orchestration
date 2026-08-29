@@ -1,0 +1,5 @@
+role,domain,notes
+hr,hr,HR/people team maps directly to the HR domain agent
+finance,finance,Finance/accounting team maps directly to the Finance domain agent
+it,it,Software/IT/engineering team maps directly to the IT domain agent
+sales,,Sales is not covered by any of the three domain corpora; left unmapped intentionally so the system falls back to fan-out instead of guessing
